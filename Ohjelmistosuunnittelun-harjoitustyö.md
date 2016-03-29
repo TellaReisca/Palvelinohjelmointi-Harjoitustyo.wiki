@@ -50,3 +50,24 @@ As a musician, I want questions that can be answered by all kinds of people.
 
 
 ## UML-käsitemallit
+
+![Käsitemalli](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/UML_k%C3%A4sitemmalli.png)
+
+
+## Luokkamallit
+
+![Luokkamalli](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/UML_luokkamallit.png)
+
+
+## Sekvenssikaavio
+
+![Sekvenssikaavio](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/Sekvenssikaavio.png)
+
+
+## Projektisuunnitelma
+
+Tatu Reijonen suunnittelee ja toteuttaa tietokannan sovellukseen. Mikko Tella on vastuussa sovelluksen logiikasta ja dokumentoinnista. Ulkoasu suunnitellaan ja vii-meistellään yhteistoimin. Kummallekin kehittäjälle tulee noin 50 työtuntia.
+
+
+### Tuntimäärät
+
