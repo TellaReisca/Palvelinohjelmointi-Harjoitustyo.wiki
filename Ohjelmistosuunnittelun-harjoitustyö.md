@@ -20,7 +20,7 @@ Toteutetaan tietovisasovellus, joka antaa käyttäjälle tietokannasta kysymykse
 ## User stories
 
 
-# User story
+### User story
 
 
 Käyttäjä voi valita haluamansa aiheen
@@ -35,7 +35,7 @@ Käyttäjä voi väärän vastauksen jälkeen aloittaa alusta
 Käyttäjä voi jatkaa peliä käytännössä loputtomiin.
 
 
-# User story-muodollinen malli
+### User story-muodollinen malli
 
 As a girl, I want questions that can be answered by a girl with limited life experience.
 
