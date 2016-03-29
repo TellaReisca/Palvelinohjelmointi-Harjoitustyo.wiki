@@ -11,6 +11,42 @@ Toteutetaan tietovisasovellus, joka antaa käyttäjälle tietokannasta kysymykse
 ![Ruutu 1](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/ruutu1.png)
 
 
-![Ruutu 2](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/ruutu1.png)
+![Ruutu 2](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/ruutu2.png)
 
 
+![Ruutu 3](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/ruutu3.png)
+
+
+## User stories
+
+
+# User story
+
+
+Käyttäjä voi valita haluamansa aiheen
+
+ 
+Käyttäjä voi valita minkä tahansa neljästä vastauksesta
+
+
+Käyttäjä voi väärän vastauksen jälkeen aloittaa alusta 
+
+
+Käyttäjä voi jatkaa peliä käytännössä loputtomiin.
+
+
+# User story-muodollinen malli
+
+As a girl, I want questions that can be answered by a girl with limited life experience.
+
+
+As a boy, I want questions that are easier in the beginning and get harder as you play.
+
+
+As an athlete, I want questions that can be answered by people who don’t spend so much time in school.
+
+
+As a musician, I want questions that can be answered by all kinds of people.
+
+
+## UML-käsitemallit
