@@ -66,8 +66,19 @@ As a musician, I want questions that can be answered by all kinds of people.
 
 ## Projektisuunnitelma
 
-Tatu Reijonen suunnittelee ja toteuttaa tietokannan sovellukseen. Mikko Tella on vastuussa sovelluksen logiikasta ja dokumentoinnista. Ulkoasu suunnitellaan ja vii-meistellään yhteistoimin. Kummallekin kehittäjälle tulee noin 50 työtuntia.
+Tatu Reijonen suunnittelee ja toteuttaa tietokannan sovellukseen. Mikko Tella on vastuussa sovelluksen logiikasta ja dokumentoinnista. Ulkoasu suunnitellaan ja viimeistellään yhteistoimin. Kummallekin kehittäjälle tulee noin 50 työtuntia.
 
 
 ### Tuntimäärät
 
+![Työmääräarviot](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/Ty%C3%B6m%C3%A4%C3%A4r%C3%A4t.png)
+
+
+## E&R -kaaviot tietokannasta
+
+asdasdasdasdasdasdasd
+
+
+## Kokonaisarkkitehtuurin kuvaus
+
+Kokonaisarkkitehtuurin kuvaus vapaamuotoisesti (esim. tasomalli, package diagram tai deployment diagram UML:ssä)
