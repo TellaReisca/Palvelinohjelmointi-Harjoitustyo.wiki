@@ -75,8 +75,7 @@ Tatu Reijonen suunnittelee ja toteuttaa tietokannan sovellukseen. Mikko Tella on
 
 
 ## E&R -kaaviot tietokannasta
-http://student.labranet.jamk.fi/~H8510/Ohjelmistosuunnittelu/Harkkatyo/erdplus-diagram.png
-Tämä tulee muuttumaan vielä hieman
+![ER model](http://student.labranet.jamk.fi/~H8510/Ohjelmistosuunnittelu/Harkkatyo/TietovisaERModel.png)
 
 
 ## Kokonaisarkkitehtuurin kuvaus
