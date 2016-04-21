@@ -81,5 +81,3 @@ Tatu Reijonen suunnittelee ja toteuttaa tietokannan sovellukseen. Mikko Tella on
 ## Kokonaisarkkitehtuurin kuvaus
 
 ![](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/kokonaisarkkitehtuurin%20kuvaus.png)
-
-Kokonaisarkkitehtuurin kuvaus vapaamuotoisesti (esim. tasomalli, package diagram tai deployment diagram UML:ssä)
